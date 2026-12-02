@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Fruit | ร้านขายผลไม้สด</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍉 ร้านหอมฉุน </div>
+    <nav>
+        <a href="#home">หน้าแรก</a>
+        <a href="#products">สินค้า</a>
+        <a href="#cart">ตะกร้าสินค้า 🛒</a>
+        <a href="#contact">ติดต่อเรา</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>ผลไม้สดใหม่ทุกวัน 🍊</h1>
+        <p>คัดสรรผลไม้คุณภาพดี สด สะอาด ส่งตรงถึงคุณ</p>
+        <a href="#products" class="btn">เลือกซื้อสินค้า</a>
+    </div>
+</section>
+
+<section class="products" id="products">
+    <h2>🍎 ผลไม้ของเรา</h2>
+    <p class="subtitle">เลือกผลไม้ที่คุณชื่นชอบ</p>
+
+    <div class="product-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=500" alt="แอปเปิล">
+            <h3>🍎 แอปเปิล</h3>
+            <p>ราคา 50 บาท / กก.</p>
+            <button onclick="addToCart('แอปเปิล',50)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=500" alt="สับปะรด">
+            <h3>🍍 สับปะรด</h3>
+            <p>ราคา 35 บาท / ลูก</p>
+            <button onclick="addToCart('สับปะรด',35)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=500" alt="กล้วย">
+            <h3>🍌 กล้วย</h3>
+            <p>ราคา 30 บาท / หวี</p>
+            <button onclick="addToCart('กล้วย',30)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=500" alt="ส้ม">
+            <h3>🍊 ส้ม</h3>
+            <p>ราคา 60 บาท / กก.</p>
+            <button onclick="addToCart('ส้ม',60)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="มะม่วงน้ำดอกไม้-1.jpg" alt="มะม่วง">
+            <h3>🥭 มะม่วง</h3>
+            <p>ราคา 40 บาท / กก.</p>
+            <button onclick="addToCart('มะม่วง',40)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="สตอเบร์รี่.gif" alt="สตรอว์เบอร์รี">
+            <h3>🍓 สตรอว์เบอร์รี</h3>
+            <p>ราคา 100 บาท / กล่อง</p>
+            <button onclick="addToCart('สตรอว์เบอร์รี',100)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="องุ่น.png" alt="องุ่น">
+            <h3>🍇 องุ่น</h3>
+            <p>ราคา 80 บาท / กก.</p>
+            <button onclick="addToCart('องุ่น',80)">สั่งซื้อ</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=500" alt="แตงโม">
+            <h3>🍉 แตงโม</h3>
+            <p>ราคา 45 บาท / ลูก</p>
+            <button onclick="addToCart('แตงโม',45)">สั่งซื้อ</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="cart" id="cart">
+    <h2>🛒 ตะกร้าสินค้าของคุณ</h2>
+
+    <div id="cart-items">
+        <p class="empty">ยังไม่มีสินค้าในตะกร้า</p>
+    </div>
+
+    <div class="total">
+        ราคารวมทั้งหมด:
+        <span id="total">0</span> บาท
+    </div>
+
+    <button class="checkout-btn" onclick="checkout()">
+        ยืนยันการสั่งซื้อ
+    </button>
+</section>
+
+<section class="about">
+    <h2>เกี่ยวกับร้าน หอมฉุน </h2>
+    <p>
+        ร้าน หอมฉุน จำหน่ายผลไม้สดใหม่
+        คัดสรรผลไม้คุณภาพดี เพื่อสุขภาพที่ดีของลูกค้า
+        สด สะอาด อร่อย และราคาย่อมเยา
+    </p>
+</section>
+
+<footer id="contact">
+    <h3>🍉 ร้านหอมฉุน </h3>
+    <p>โทรศัพท์: 099-999-9999</p>
+    <p>Facebook: หอมฉุน Shop</p>
+    <p>© 2026 หอมฉุน Shop</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
